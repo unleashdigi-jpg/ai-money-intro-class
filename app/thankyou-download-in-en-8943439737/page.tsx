@@ -4,8 +4,12 @@ export default function ThankYouPage() {
   const bookDownloadUrl =
     'https://drive.google.com/uc?export=download&id=1ZWBPvuxJZTKukkNuyaLpsPHRRzk8brJM';
 
+  const whatsappCommunityUrl =
+    'https://chat.whatsapp.com/LxuIHNHfXGS7zRkQK4AXKP';
+
   return (
     <main className="min-h-screen bg-ink-950 text-white">
+      {/* Hero */}
       <section className="border-b border-line/60">
         <div className="mx-auto max-w-4xl px-6 py-16 text-center sm:py-20">
           <div className="mb-6 text-sm font-semibold uppercase tracking-[0.2em] text-emerald-400">
@@ -24,10 +28,12 @@ export default function ThankYouPage() {
         </div>
       </section>
 
+      {/* Book Section */}
       <section className="px-6 py-14 sm:py-20">
         <div className="mx-auto max-w-4xl">
           <div className="grid items-center gap-10 rounded-3xl border border-line/70 bg-ink-900 p-6 shadow-2xl sm:p-10 md:grid-cols-[260px_1fr]">
             
+            {/* Book Cover */}
             <div className="mx-auto w-full max-w-[260px]">
               <Image
                 src="/images/ai-money-book-cover.png"
@@ -39,6 +45,7 @@ export default function ThankYouPage() {
               />
             </div>
 
+            {/* Book Details */}
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.15em] text-emerald-400">
                 Your Bonus Book
@@ -63,6 +70,7 @@ export default function ThankYouPage() {
                 monetization opportunities with AI.
               </p>
 
+              {/* Download Book */}
               <a
                 href={bookDownloadUrl}
                 target="_blank"
@@ -72,14 +80,26 @@ export default function ThankYouPage() {
                 Download AI Money Book →
               </a>
 
+              {/* WhatsApp Community */}
+              <a
+                href={whatsappCommunityUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-full items-center justify-center rounded-xl border border-emerald-400/50 bg-emerald-400/10 px-6 py-4 text-base font-bold text-emerald-300 transition hover:bg-emerald-400/20 sm:w-auto"
+              >
+                Join AI Money Mastery WhatsApp Community →
+              </a>
+
               <p className="mt-4 text-sm leading-6 text-slate-500">
-                The book will open/download from Google Drive.
+                Download your book and join the WhatsApp community for class
+                updates and announcements.
               </p>
             </div>
           </div>
         </div>
       </section>
 
+      {/* What Happens Next */}
       <section className="border-t border-line/60 bg-ink-900/50 px-6 py-14">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">
@@ -88,25 +108,43 @@ export default function ThankYouPage() {
 
           <div className="mt-8 grid gap-5 text-left sm:grid-cols-3">
             <div className="rounded-2xl border border-line/60 bg-ink-900 p-6">
-              <div className="text-2xl font-bold text-emerald-400">01</div>
-              <h3 className="mt-3 font-semibold">Read the Book</h3>
+              <div className="text-2xl font-bold text-emerald-400">
+                01
+              </div>
+
+              <h3 className="mt-3 font-semibold">
+                Read the Book
+              </h3>
+
               <p className="mt-2 text-sm leading-6 text-slate-400">
                 Start exploring the AI Money opportunities and ideas.
               </p>
             </div>
 
             <div className="rounded-2xl border border-line/60 bg-ink-900 p-6">
-              <div className="text-2xl font-bold text-emerald-400">02</div>
-              <h3 className="mt-3 font-semibold">Join the Intro Class</h3>
+              <div className="text-2xl font-bold text-emerald-400">
+                02
+              </div>
+
+              <h3 className="mt-3 font-semibold">
+                Join the WhatsApp Community
+              </h3>
+
               <p className="mt-2 text-sm leading-6 text-slate-400">
-                Discover how AI skills can become practical income
-                opportunities.
+                Stay connected and receive AI Money Mastery class updates
+                and announcements.
               </p>
             </div>
 
             <div className="rounded-2xl border border-line/60 bg-ink-900 p-6">
-              <div className="text-2xl font-bold text-emerald-400">03</div>
-              <h3 className="mt-3 font-semibold">Find Your AI Money Path</h3>
+              <div className="text-2xl font-bold text-emerald-400">
+                03
+              </div>
+
+              <h3 className="mt-3 font-semibold">
+                Find Your AI Money Path
+              </h3>
+
               <p className="mt-2 text-sm leading-6 text-slate-400">
                 Identify the opportunities that fit your skills and goals.
               </p>
@@ -115,6 +153,7 @@ export default function ThankYouPage() {
         </div>
       </section>
 
+      {/* Closing */}
       <section className="px-6 py-14 text-center sm:py-20">
         <div className="mx-auto max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-emerald-400">
@@ -131,6 +170,7 @@ export default function ThankYouPage() {
         </div>
       </section>
 
+      {/* Footer */}
       <footer className="border-t border-line/60 px-6 py-8">
         <div className="mx-auto max-w-5xl text-center text-sm text-slate-500">
           © {new Date().getFullYear()} AI Money. All rights reserved.
