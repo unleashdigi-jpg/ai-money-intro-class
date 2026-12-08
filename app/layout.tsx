@@ -24,10 +24,9 @@ export const metadata: Metadata = {
 };
 
 /**
- * NOTE FOR MULTI-LANGUAGE:
- * When /intro-class/en is added, move this root layout into route groups
- * (app/(ml)/layout.tsx and app/(en)/layout.tsx) so <html lang> can differ per locale.
- * For now the whole site is Malayalam-first.
+ * Individual landing-page sections declare their own language with lang attributes.
+ * The shared document language defaults to English; the Malayalam landing page
+ * overrides its main content language to Malayalam for assistive technology.
  */
 export default function RootLayout({
   children,
@@ -35,7 +34,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ml" className={malayalam.variable}>
+    <html lang="en" className={malayalam.variable}>
       <body>
         {children}
 
