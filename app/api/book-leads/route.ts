@@ -74,8 +74,9 @@ async function sendWhatsApp(to: string, bookUrl: string, language: 'en' | 'ml') 
   if (!token || !phoneNumberId || !templateName) return false;
 
   const apiVersion = process.env.WHATSAPP_API_VERSION || 'v23.0';
-  const templateLanguage =
-    process.env.WHATSAPP_TEMPLATE_LANGUAGE || (language === 'ml' ? 'ml' : 'en_US');
+  const templateLanguage = language === 'ml'
+    ? (process.env.WHATSAPP_TEMPLATE_LANGUAGE_ML || 'ml')
+    : (process.env.WHATSAPP_TEMPLATE_LANGUAGE_EN || 'en_US');
 
   const response = await fetch(
     `https://graph.facebook.com/${apiVersion}/${phoneNumberId}/messages`,
