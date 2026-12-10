@@ -21,6 +21,9 @@ export const metadata: Metadata = {
     default: 'AI Money — Monetize AI',
     template: '%s | AI Money',
   },
+  other: {
+    'mylead-verification': 'a1879154a4af5dca8dfe5d17c009c96f',
+  },
 };
 
 /**
